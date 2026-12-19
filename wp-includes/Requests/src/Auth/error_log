@@ -1,0 +1,236 @@
+[20-Jun-2025 01:41:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[23-Jun-2025 23:42:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[24-Jun-2025 00:17:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[04-Jul-2025 13:59:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[26-Aug-2025 22:40:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[28-Aug-2025 14:41:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[31-Aug-2025 20:03:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[06-Sep-2025 14:01:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[06-Sep-2025 14:18:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[08-Sep-2025 13:14:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[12-Sep-2025 12:31:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[12-Sep-2025 12:45:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[14-Sep-2025 10:41:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[14-Sep-2025 10:57:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[22-Sep-2025 19:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[22-Sep-2025 19:44:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[03-Oct-2025 14:01:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[03-Oct-2025 14:27:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[08-Oct-2025 09:22:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[15-Oct-2025 16:49:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[15-Oct-2025 17:04:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[20-Oct-2025 18:49:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[23-Oct-2025 15:33:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 09:59:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 19:19:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Nov-2025 23:27:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[28-Nov-2025 17:35:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[28-Nov-2025 17:35:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Dec-2025 20:43:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[02-Dec-2025 20:49:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[07-Dec-2025 09:41:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[07-Dec-2025 11:32:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[10-Dec-2025 17:31:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[10-Dec-2025 17:31:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[12-Dec-2025 20:43:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[12-Dec-2025 20:43:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[13-Dec-2025 11:23:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[13-Dec-2025 11:23:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[20-Dec-2025 23:52:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[24-Dec-2025 16:05:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[24-Dec-2025 16:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[15-Jan-2026 21:46:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[15-Jan-2026 22:06:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[27-Feb-2026 12:09:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[18-Mar-2026 20:32:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[18-Mar-2026 20:45:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[18-Mar-2026 20:45:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[27-Mar-2026 09:27:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[31-Mar-2026 23:38:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[31-Mar-2026 23:48:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[01-Apr-2026 15:56:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Auth' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23

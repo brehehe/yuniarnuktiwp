@@ -1,0 +1,200 @@
+[20-Jun-2025 01:42:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[23-Jun-2025 23:43:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[24-Jun-2025 00:18:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[04-Jul-2025 14:01:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[06-Sep-2025 14:02:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[06-Sep-2025 14:19:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[12-Sep-2025 12:31:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[12-Sep-2025 12:46:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[14-Sep-2025 10:42:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[14-Sep-2025 10:58:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[22-Sep-2025 19:24:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[22-Sep-2025 19:46:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[03-Oct-2025 14:28:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[15-Oct-2025 16:50:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[15-Oct-2025 17:05:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 09:59:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 19:35:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Nov-2025 23:36:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[28-Nov-2025 17:35:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[28-Nov-2025 17:35:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Dec-2025 20:43:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[02-Dec-2025 20:50:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[07-Dec-2025 09:41:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[07-Dec-2025 11:32:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[10-Dec-2025 17:31:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[10-Dec-2025 17:31:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[12-Dec-2025 20:43:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[12-Dec-2025 20:43:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[13-Dec-2025 11:23:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[13-Dec-2025 11:23:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[24-Dec-2025 16:07:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[24-Dec-2025 16:33:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[15-Jan-2026 21:48:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[15-Jan-2026 22:08:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[27-Feb-2026 12:09:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[18-Mar-2026 20:32:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[18-Mar-2026 20:32:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[18-Mar-2026 20:45:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[18-Mar-2026 20:45:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[27-Mar-2026 09:27:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[31-Mar-2026 23:38:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[31-Mar-2026 23:49:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[01-Apr-2026 15:56:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Exception\Transport' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17

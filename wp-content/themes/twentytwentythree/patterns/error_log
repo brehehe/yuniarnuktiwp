@@ -1,0 +1,216 @@
+[31-May-2025 03:22:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[31-May-2025 03:22:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html__() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php on line 20
+[31-May-2025 03:22:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[31-May-2025 03:22:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php on line 13
+[31-May-2025 03:22:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[31-May-2025 03:22:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[31-May-2025 03:22:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php on line 29
+[26-Jun-2025 07:00:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[04-Jul-2025 09:26:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[04-Aug-2025 04:09:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[04-Aug-2025 04:09:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html__() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php on line 20
+[04-Aug-2025 04:09:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[04-Aug-2025 04:09:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php on line 13
+[04-Aug-2025 04:09:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[04-Aug-2025 04:09:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[04-Aug-2025 04:09:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php on line 29
+[10-Aug-2025 14:35:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[30-Nov-2025 13:50:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[30-Nov-2025 13:50:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[30-Nov-2025 13:50:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[30-Nov-2025 13:50:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[08-Mar-2026 03:49:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[08-Mar-2026 03:49:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[08-Mar-2026 03:49:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[08-Mar-2026 03:49:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[09-Mar-2026 17:50:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[09-Mar-2026 17:50:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[09-Mar-2026 17:50:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[09-Mar-2026 17:50:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[14-Mar-2026 23:52:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[14-Mar-2026 23:52:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html__() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php on line 20
+[14-Mar-2026 23:52:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[14-Mar-2026 23:52:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php on line 13
+[14-Mar-2026 23:52:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[14-Mar-2026 23:52:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[14-Mar-2026 23:52:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php on line 29
+[16-Mar-2026 05:30:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[16-Mar-2026 05:30:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[16-Mar-2026 05:30:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[16-Mar-2026 05:30:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[26-Mar-2026 06:58:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[26-Mar-2026 06:58:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html__() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php on line 20
+[26-Mar-2026 06:58:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[26-Mar-2026 06:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php on line 13
+[26-Mar-2026 06:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[26-Mar-2026 06:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[26-Mar-2026 06:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php on line 29
+[26-Mar-2026 08:53:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/call-to-action.php on line 16
+[26-Mar-2026 08:53:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html__() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/footer-default.php on line 20
+[26-Mar-2026 08:53:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-404.php on line 13
+[26-Mar-2026 08:53:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-comments.php on line 13
+[26-Mar-2026 08:53:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-heading.php on line 9
+[26-Mar-2026 08:53:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/hidden-no-results.php on line 10
+[26-Mar-2026 08:53:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function esc_html_x() in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentythree/patterns/post-meta.php on line 29

@@ -1,0 +1,200 @@
+[20-Jun-2025 01:35:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[24-Jun-2025 00:00:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[04-Jul-2025 14:08:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[06-Sep-2025 14:15:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[06-Sep-2025 14:29:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[12-Sep-2025 12:43:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[12-Sep-2025 12:53:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[14-Sep-2025 10:54:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[14-Sep-2025 11:05:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[22-Sep-2025 19:40:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[22-Sep-2025 19:58:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[03-Oct-2025 14:23:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[03-Oct-2025 14:43:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[15-Oct-2025 17:01:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[15-Oct-2025 17:15:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 10:08:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Nov-2025 21:41:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[03-Nov-2025 01:30:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[28-Nov-2025 17:35:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[28-Nov-2025 17:35:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Dec-2025 20:48:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[02-Dec-2025 20:54:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[07-Dec-2025 09:40:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[07-Dec-2025 11:32:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[10-Dec-2025 17:31:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[10-Dec-2025 17:31:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[12-Dec-2025 20:42:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[12-Dec-2025 20:42:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[13-Dec-2025 11:23:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[13-Dec-2025 11:23:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[24-Dec-2025 16:26:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[24-Dec-2025 16:46:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[15-Jan-2026 22:03:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[15-Jan-2026 22:20:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[27-Feb-2026 12:09:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[18-Mar-2026 20:32:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[18-Mar-2026 20:32:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[18-Mar-2026 20:45:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[18-Mar-2026 20:45:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[27-Mar-2026 09:28:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[31-Mar-2026 23:46:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[31-Mar-2026 23:54:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10
+[01-Apr-2026 15:55:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_AES_KeySchedule' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/Core/AES/Expanded.php on line 10

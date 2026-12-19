@@ -1,0 +1,16 @@
+[09-Mar-2026 17:50:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'Elementor\Widget_Button' not found in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/ButtonWidget.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/ButtonWidget.php on line 20
+[09-Mar-2026 17:50:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'Elementor\Widget_Base' not found in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/Widget.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/Widget.php on line 20
+[16-Mar-2026 05:30:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'Elementor\Widget_Button' not found in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/ButtonWidget.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/ButtonWidget.php on line 20
+[16-Mar-2026 05:30:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'Elementor\Widget_Base' not found in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/Widget.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/plugins/optinmonster/OMAPI/Elementor/Widget.php on line 20

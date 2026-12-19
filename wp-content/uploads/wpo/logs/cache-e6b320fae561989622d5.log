@@ -1,0 +1,9 @@
+[2025-11-20 16:12:06 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-24 14:29:25 : INFO] - Pruning the Cache log file 
+[2025-11-25 00:12:16 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-25 00:12:42 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-25 00:12:48 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-25 00:12:57 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-25 00:13:01 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-11-25 00:13:01 : INFO] - Full Cache Purge triggered by: WPO_Page_Cache::disable 
+[2025-11-25 00:13:01 : INFO] - Full Cache Purge triggered by: WP_Optimize_Minify_Cache_Functions::purge_others 

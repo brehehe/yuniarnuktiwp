@@ -1,0 +1,1972 @@
+[10-May-2025 13:58:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-May-2025 13:58:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-May-2025 16:33:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-May-2025 16:33:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[11-May-2025 05:06:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[11-May-2025 05:06:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-May-2025 01:51:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-May-2025 01:51:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-May-2025 21:50:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-May-2025 21:50:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[15-May-2025 08:36:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[15-May-2025 08:36:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[17-May-2025 13:02:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[17-May-2025 13:02:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[31-May-2025 03:25:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[31-May-2025 03:25:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Jun-2025 01:40:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Jun-2025 01:40:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[23-Jun-2025 23:47:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[23-Jun-2025 23:47:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Jul-2025 14:04:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Jul-2025 14:04:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Aug-2025 04:11:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Aug-2025 04:11:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[22-Aug-2025 07:33:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[22-Aug-2025 07:33:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[25-Aug-2025 00:46:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[25-Aug-2025 00:46:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[26-Aug-2025 22:41:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[26-Aug-2025 22:41:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[28-Aug-2025 14:42:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[28-Aug-2025 14:42:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[29-Aug-2025 00:45:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[29-Aug-2025 00:45:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[29-Aug-2025 00:46:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[29-Aug-2025 00:46:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[29-Aug-2025 19:17:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[29-Aug-2025 19:17:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[30-Aug-2025 06:39:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[30-Aug-2025 06:39:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[30-Aug-2025 06:40:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[30-Aug-2025 06:40:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[31-Aug-2025 20:03:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[31-Aug-2025 20:03:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[01-Sep-2025 13:40:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[01-Sep-2025 13:40:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[01-Sep-2025 13:43:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[01-Sep-2025 13:43:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Sep-2025 13:21:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Sep-2025 13:21:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Sep-2025 03:47:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Sep-2025 03:47:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Sep-2025 07:42:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Sep-2025 07:42:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[06-Sep-2025 14:05:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[06-Sep-2025 14:05:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[06-Sep-2025 22:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[06-Sep-2025 22:25:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[08-Sep-2025 13:13:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[08-Sep-2025 13:13:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[09-Sep-2025 09:46:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[09-Sep-2025 09:46:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[09-Sep-2025 09:47:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[09-Sep-2025 09:47:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-Sep-2025 07:42:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-Sep-2025 07:42:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-Sep-2025 07:47:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-Sep-2025 07:47:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-Sep-2025 23:06:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-Sep-2025 23:06:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[11-Sep-2025 08:17:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[11-Sep-2025 08:17:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Sep-2025 12:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-Sep-2025 12:34:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[14-Sep-2025 10:44:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[14-Sep-2025 10:44:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Sep-2025 04:57:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Sep-2025 04:57:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Sep-2025 13:44:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Sep-2025 13:44:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[22-Sep-2025 19:27:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[22-Sep-2025 19:27:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Oct-2025 14:06:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Oct-2025 14:06:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[08-Oct-2025 04:26:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[08-Oct-2025 04:26:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[09-Oct-2025 03:10:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[09-Oct-2025 03:11:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[14-Oct-2025 00:01:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[14-Oct-2025 00:01:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[15-Oct-2025 16:52:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[15-Oct-2025 16:52:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[16-Oct-2025 19:34:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[16-Oct-2025 19:34:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Oct-2025 18:50:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Oct-2025 18:50:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[23-Oct-2025 15:33:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[23-Oct-2025 15:33:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Nov-2025 10:04:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Nov-2025 10:04:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Nov-2025 00:05:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Nov-2025 00:05:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[06-Nov-2025 19:27:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[06-Nov-2025 19:27:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[28-Nov-2025 17:35:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[28-Nov-2025 17:35:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[28-Nov-2025 17:35:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[28-Nov-2025 17:35:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[29-Nov-2025 06:17:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[29-Nov-2025 06:17:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[30-Nov-2025 13:48:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Dec-2025 20:44:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Dec-2025 20:44:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Dec-2025 13:42:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[07-Dec-2025 09:40:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[07-Dec-2025 09:40:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[07-Dec-2025 09:40:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[07-Dec-2025 09:40:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[07-Dec-2025 11:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[07-Dec-2025 11:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[07-Dec-2025 11:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[07-Dec-2025 11:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-Dec-2025 17:31:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-Dec-2025 17:31:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[10-Dec-2025 17:31:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Dec-2025 20:43:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Dec-2025 20:43:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-Dec-2025 20:43:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[12-Dec-2025 20:43:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[12-Dec-2025 20:43:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Dec-2025 20:43:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-Dec-2025 20:43:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[12-Dec-2025 20:43:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[13-Dec-2025 11:23:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[13-Dec-2025 11:23:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[13-Dec-2025 11:23:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[13-Dec-2025 11:23:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[13-Dec-2025 11:24:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[13-Dec-2025 11:24:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[13-Dec-2025 11:24:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[13-Dec-2025 11:24:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[14-Dec-2025 07:13:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[14-Dec-2025 07:13:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[14-Dec-2025 07:13:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[14-Dec-2025 07:13:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 13:16:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:27:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:27:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:27:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:27:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:28:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:28:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:28:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:29:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:30:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:30:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:30:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:30:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:31:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:34:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:35:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:35:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:35:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:35:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:35:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:35:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:35:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:37:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:37:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:37:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:37:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:38:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:38:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:38:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:38:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:39:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:39:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:39:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:39:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:40:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:40:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:40:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:40:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:42:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:42:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:42:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:42:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:43:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:43:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:43:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:43:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:44:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:44:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:44:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:44:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:45:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:45:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:45:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:45:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:46:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:46:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:46:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:46:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:48:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:48:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:48:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:48:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:49:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:49:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:49:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:49:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:50:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:50:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:50:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:50:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:51:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:51:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:51:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:51:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:53:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:53:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:53:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:53:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:54:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:54:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:54:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:54:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:55:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:55:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:55:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:55:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:56:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:56:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:56:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:56:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:58:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:58:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:58:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:58:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Dec-2025 23:59:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Dec-2025 23:59:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Dec-2025 23:59:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Dec-2025 23:59:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[21-Dec-2025 00:00:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[21-Dec-2025 00:00:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[21-Dec-2025 00:00:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[21-Dec-2025 00:00:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[21-Dec-2025 00:01:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[21-Dec-2025 00:01:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[21-Dec-2025 00:01:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[21-Dec-2025 00:01:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[23-Dec-2025 00:44:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[23-Dec-2025 00:44:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[24-Dec-2025 16:10:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[24-Dec-2025 16:11:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[24-Dec-2025 16:11:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[24-Dec-2025 16:11:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[25-Dec-2025 07:47:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[25-Dec-2025 07:47:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[25-Dec-2025 07:47:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[25-Dec-2025 07:47:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[08-Jan-2026 01:54:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[08-Jan-2026 01:54:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[08-Jan-2026 01:54:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[08-Jan-2026 01:54:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[08-Jan-2026 02:02:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[08-Jan-2026 02:02:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[08-Jan-2026 02:02:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[08-Jan-2026 02:02:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[15-Jan-2026 21:50:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[15-Jan-2026 21:50:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[15-Jan-2026 21:50:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[15-Jan-2026 21:50:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[21-Jan-2026 23:17:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[21-Jan-2026 23:17:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[21-Jan-2026 23:17:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[21-Jan-2026 23:17:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[21-Jan-2026 23:20:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[21-Jan-2026 23:20:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[21-Jan-2026 23:20:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[21-Jan-2026 23:20:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[26-Jan-2026 16:55:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[26-Jan-2026 16:55:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[26-Jan-2026 16:55:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[26-Jan-2026 16:55:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[28-Jan-2026 15:14:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[28-Jan-2026 15:14:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[28-Jan-2026 15:14:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[28-Jan-2026 15:14:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[04-Feb-2026 13:27:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Feb-2026 13:27:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[04-Feb-2026 13:28:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Feb-2026 13:28:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[05-Feb-2026 13:32:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[05-Feb-2026 13:32:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[05-Feb-2026 13:32:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[05-Feb-2026 13:32:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[06-Feb-2026 11:30:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[06-Feb-2026 11:30:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[06-Feb-2026 11:30:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[06-Feb-2026 11:30:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[09-Feb-2026 13:38:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[09-Feb-2026 13:38:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[09-Feb-2026 13:38:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[09-Feb-2026 13:38:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[12-Feb-2026 22:19:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Feb-2026 22:19:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[12-Feb-2026 22:19:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[12-Feb-2026 22:19:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[13-Feb-2026 07:34:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[13-Feb-2026 07:34:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[13-Feb-2026 07:34:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[13-Feb-2026 07:34:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[19-Feb-2026 02:09:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[19-Feb-2026 02:09:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[19-Feb-2026 02:09:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[19-Feb-2026 02:09:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[19-Feb-2026 12:19:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[19-Feb-2026 12:19:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[19-Feb-2026 12:19:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[19-Feb-2026 12:19:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[25-Feb-2026 14:49:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[25-Feb-2026 14:49:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[25-Feb-2026 14:49:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[25-Feb-2026 14:49:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[27-Feb-2026 12:08:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[27-Feb-2026 12:09:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[27-Feb-2026 12:09:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[27-Feb-2026 12:09:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[27-Feb-2026 22:21:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[27-Feb-2026 22:21:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[27-Feb-2026 22:21:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[27-Feb-2026 22:21:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[01-Mar-2026 11:31:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[01-Mar-2026 11:31:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[01-Mar-2026 11:31:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[01-Mar-2026 11:31:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[01-Mar-2026 11:41:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[01-Mar-2026 11:41:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[01-Mar-2026 11:41:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[01-Mar-2026 11:41:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[02-Mar-2026 13:27:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Mar-2026 13:27:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[02-Mar-2026 13:27:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Mar-2026 13:27:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[08-Mar-2026 03:48:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[08-Mar-2026 03:48:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[09-Mar-2026 17:49:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[09-Mar-2026 17:49:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[14-Mar-2026 23:48:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[14-Mar-2026 23:48:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[14-Mar-2026 23:48:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[14-Mar-2026 23:48:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[16-Mar-2026 05:29:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[16-Mar-2026 05:29:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 01:59:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[18-Mar-2026 01:59:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Mar-2026 01:59:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[18-Mar-2026 01:59:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Mar-2026 20:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[18-Mar-2026 20:32:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 20:45:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[18-Mar-2026 20:45:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 20:45:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Mar-2026 20:45:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[18-Mar-2026 20:45:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[18-Mar-2026 20:45:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Mar-2026 20:45:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Mar-2026 20:45:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[19-Mar-2026 11:42:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[19-Mar-2026 11:42:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[19-Mar-2026 11:42:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[19-Mar-2026 11:42:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[20-Mar-2026 10:11:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[20-Mar-2026 10:11:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[20-Mar-2026 10:11:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[20-Mar-2026 10:11:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[21-Mar-2026 12:10:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[21-Mar-2026 12:10:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[21-Mar-2026 12:10:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[21-Mar-2026 12:10:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[22-Mar-2026 10:54:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[22-Mar-2026 10:54:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[22-Mar-2026 10:54:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[22-Mar-2026 10:54:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[23-Mar-2026 16:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[23-Mar-2026 16:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[23-Mar-2026 16:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[23-Mar-2026 16:25:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[26-Mar-2026 05:08:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[26-Mar-2026 05:08:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[26-Mar-2026 05:08:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[26-Mar-2026 05:08:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[26-Mar-2026 06:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[26-Mar-2026 06:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[26-Mar-2026 06:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[26-Mar-2026 06:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[26-Mar-2026 08:50:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[26-Mar-2026 08:50:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[26-Mar-2026 08:50:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[26-Mar-2026 08:50:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[27-Mar-2026 02:59:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[27-Mar-2026 02:59:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[27-Mar-2026 02:59:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[27-Mar-2026 02:59:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[27-Mar-2026 09:26:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[27-Mar-2026 09:26:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[27-Mar-2026 09:26:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[27-Mar-2026 09:26:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[30-Mar-2026 22:49:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[30-Mar-2026 22:49:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[30-Mar-2026 22:49:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[30-Mar-2026 22:49:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[31-Mar-2026 22:38:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[31-Mar-2026 22:38:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[31-Mar-2026 22:38:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[31-Mar-2026 22:38:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[31-Mar-2026 23:40:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[31-Mar-2026 23:40:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[31-Mar-2026 23:40:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[31-Mar-2026 23:40:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[01-Apr-2026 15:55:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[01-Apr-2026 15:55:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[01-Apr-2026 15:55:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[01-Apr-2026 15:55:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[02-Apr-2026 04:19:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Apr-2026 04:19:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[02-Apr-2026 04:19:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Apr-2026 04:19:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[02-Apr-2026 20:53:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[02-Apr-2026 20:53:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[02-Apr-2026 20:53:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[02-Apr-2026 20:53:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[03-Apr-2026 00:47:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Apr-2026 00:47:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Apr-2026 00:47:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[03-Apr-2026 00:47:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[03-Apr-2026 06:16:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Apr-2026 06:16:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Apr-2026 06:17:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[03-Apr-2026 06:17:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[03-Apr-2026 11:51:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Apr-2026 11:51:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[03-Apr-2026 11:51:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Apr-2026 11:51:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[03-Apr-2026 12:13:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[03-Apr-2026 12:13:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[03-Apr-2026 12:13:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[03-Apr-2026 12:13:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[04-Apr-2026 14:27:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Apr-2026 14:27:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[04-Apr-2026 14:27:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Apr-2026 14:27:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119
+[12-Apr-2026 06:04:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[12-Apr-2026 06:04:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-data.php on line 98
+[12-Apr-2026 06:04:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[12-Apr-2026 06:04:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/block-bindings/term-data.php on line 119

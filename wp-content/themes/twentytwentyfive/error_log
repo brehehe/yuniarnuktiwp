@@ -1,0 +1,44 @@
+[23-Jul-2025 09:46:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[04-Aug-2025 04:06:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[21-Aug-2025 20:56:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[22-Aug-2025 23:20:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 01:49:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 01:49:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 14:11:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 18:12:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 21:26:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 21:26:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[11-Jan-2026 13:33:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25

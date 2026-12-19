@@ -1,0 +1,1152 @@
+[10-May-2025 14:05:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-May-2025 14:05:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-May-2025 14:05:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-May-2025 14:05:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[10-May-2025 16:41:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-May-2025 16:41:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-May-2025 16:41:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-May-2025 16:41:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[11-May-2025 05:15:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[11-May-2025 05:15:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[11-May-2025 05:15:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[11-May-2025 05:15:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-May-2025 02:00:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[12-May-2025 02:00:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-May-2025 02:01:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-May-2025 02:01:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[15-May-2025 08:59:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[15-May-2025 08:59:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[15-May-2025 08:59:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[15-May-2025 09:00:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[17-May-2025 13:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[17-May-2025 13:10:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[17-May-2025 13:10:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[17-May-2025 13:10:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[31-May-2025 03:24:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[31-May-2025 03:24:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[31-May-2025 03:24:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[31-May-2025 03:24:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[23-Jun-2025 23:58:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[23-Jun-2025 23:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[23-Jun-2025 23:58:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[23-Jun-2025 23:58:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[24-Jun-2025 00:20:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[24-Jun-2025 00:20:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[24-Jun-2025 00:20:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[24-Jun-2025 00:20:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[04-Jul-2025 14:10:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[04-Jul-2025 14:10:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[04-Jul-2025 14:10:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[04-Jul-2025 14:11:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[04-Aug-2025 04:10:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[04-Aug-2025 04:10:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[04-Aug-2025 04:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[04-Aug-2025 04:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[26-Aug-2025 22:42:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[26-Aug-2025 22:42:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[26-Aug-2025 22:42:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[26-Aug-2025 22:42:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[28-Aug-2025 14:42:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[28-Aug-2025 14:42:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[28-Aug-2025 14:42:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[28-Aug-2025 14:42:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[31-Aug-2025 20:04:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[31-Aug-2025 20:04:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[31-Aug-2025 20:04:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[31-Aug-2025 20:04:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[06-Sep-2025 14:13:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[06-Sep-2025 14:13:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[06-Sep-2025 14:13:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[06-Sep-2025 14:13:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[06-Sep-2025 14:27:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[06-Sep-2025 14:28:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[06-Sep-2025 14:28:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[06-Sep-2025 14:28:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[08-Sep-2025 13:14:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[08-Sep-2025 13:14:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[08-Sep-2025 13:14:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[08-Sep-2025 13:14:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Sep-2025 12:42:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[12-Sep-2025 12:42:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-Sep-2025 12:42:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Sep-2025 12:42:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Sep-2025 12:52:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[12-Sep-2025 12:52:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-Sep-2025 12:52:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Sep-2025 12:52:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[14-Sep-2025 10:52:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[14-Sep-2025 10:52:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[14-Sep-2025 10:52:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[14-Sep-2025 10:52:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[14-Sep-2025 11:04:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[14-Sep-2025 11:04:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[14-Sep-2025 11:04:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[14-Sep-2025 11:04:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[22-Sep-2025 19:38:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[22-Sep-2025 19:38:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[22-Sep-2025 19:38:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[22-Sep-2025 19:38:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[22-Sep-2025 19:56:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[22-Sep-2025 19:56:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[22-Sep-2025 19:56:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[22-Sep-2025 19:56:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Oct-2025 14:18:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Oct-2025 14:19:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Oct-2025 14:19:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Oct-2025 14:19:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Oct-2025 14:41:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Oct-2025 14:41:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Oct-2025 14:41:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Oct-2025 14:41:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[09-Oct-2025 03:33:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[09-Oct-2025 03:33:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[09-Oct-2025 03:33:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[09-Oct-2025 03:34:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[15-Oct-2025 16:59:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[15-Oct-2025 16:59:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[15-Oct-2025 16:59:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[15-Oct-2025 17:00:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[15-Oct-2025 17:13:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[15-Oct-2025 17:13:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[15-Oct-2025 17:13:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[15-Oct-2025 17:13:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[20-Oct-2025 18:50:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[20-Oct-2025 18:50:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[20-Oct-2025 18:50:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[20-Oct-2025 18:50:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[23-Oct-2025 15:33:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[23-Oct-2025 15:33:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[23-Oct-2025 15:33:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[23-Oct-2025 15:33:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 10:10:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 21:30:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Nov-2025 21:30:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Nov-2025 21:30:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Nov-2025 21:31:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Nov-2025 01:14:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Nov-2025 01:15:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Nov-2025 01:15:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Nov-2025 01:15:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[28-Nov-2025 17:35:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[28-Nov-2025 17:35:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[28-Nov-2025 17:35:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[28-Nov-2025 17:35:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[28-Nov-2025 17:35:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[28-Nov-2025 17:35:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[28-Nov-2025 17:35:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[28-Nov-2025 17:35:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Dec-2025 20:47:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Dec-2025 20:47:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Dec-2025 20:47:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Dec-2025 20:47:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Dec-2025 20:53:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Dec-2025 20:53:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Dec-2025 20:53:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[02-Dec-2025 20:53:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[07-Dec-2025 09:40:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[07-Dec-2025 09:40:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[07-Dec-2025 09:40:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[07-Dec-2025 09:40:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[07-Dec-2025 11:32:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[07-Dec-2025 11:32:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[07-Dec-2025 11:32:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[07-Dec-2025 11:32:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[10-Dec-2025 17:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Dec-2025 20:43:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Dec-2025 20:43:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-Dec-2025 20:43:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Dec-2025 20:43:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[12-Dec-2025 20:43:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Dec-2025 20:43:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-Dec-2025 20:43:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Dec-2025 20:43:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[13-Dec-2025 11:24:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[13-Dec-2025 11:24:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[13-Dec-2025 11:24:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[13-Dec-2025 11:24:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[13-Dec-2025 11:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[13-Dec-2025 11:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[13-Dec-2025 11:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[13-Dec-2025 11:25:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[20-Dec-2025 23:48:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[20-Dec-2025 23:48:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[20-Dec-2025 23:48:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[20-Dec-2025 23:48:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[24-Dec-2025 16:23:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[24-Dec-2025 16:24:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[24-Dec-2025 16:24:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[24-Dec-2025 16:24:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[24-Dec-2025 16:44:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[24-Dec-2025 16:44:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[24-Dec-2025 16:44:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[24-Dec-2025 16:44:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[15-Jan-2026 22:01:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[15-Jan-2026 22:01:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[15-Jan-2026 22:01:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[15-Jan-2026 22:01:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[15-Jan-2026 22:18:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[15-Jan-2026 22:18:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[15-Jan-2026 22:18:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[15-Jan-2026 22:18:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Feb-2026 22:17:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[12-Feb-2026 22:17:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[12-Feb-2026 22:17:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[12-Feb-2026 22:17:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[13-Feb-2026 07:40:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[13-Feb-2026 07:40:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[13-Feb-2026 07:40:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[13-Feb-2026 07:40:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[27-Feb-2026 12:07:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[27-Feb-2026 12:07:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[27-Feb-2026 12:07:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[27-Feb-2026 12:07:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Mar-2026 20:32:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Mar-2026 20:32:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Mar-2026 20:32:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[18-Mar-2026 20:32:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Mar-2026 20:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Mar-2026 20:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Mar-2026 20:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[18-Mar-2026 20:32:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Mar-2026 20:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Mar-2026 20:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Mar-2026 20:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Mar-2026 20:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[18-Mar-2026 20:44:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Mar-2026 20:44:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Mar-2026 20:44:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Mar-2026 20:44:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[27-Mar-2026 09:26:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[27-Mar-2026 09:26:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[27-Mar-2026 09:26:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[27-Mar-2026 09:26:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[31-Mar-2026 23:46:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[31-Mar-2026 23:46:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[31-Mar-2026 23:46:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[31-Mar-2026 23:46:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[31-Mar-2026 23:53:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[31-Mar-2026 23:53:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[31-Mar-2026 23:53:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[31-Mar-2026 23:53:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[01-Apr-2026 15:55:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[01-Apr-2026 15:55:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[01-Apr-2026 15:55:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[01-Apr-2026 15:55:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Apr-2026 21:00:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[02-Apr-2026 21:00:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[02-Apr-2026 21:00:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[02-Apr-2026 21:00:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Apr-2026 00:53:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Apr-2026 00:53:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Apr-2026 00:53:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Apr-2026 00:53:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Apr-2026 06:11:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Apr-2026 06:11:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Apr-2026 06:11:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[03-Apr-2026 06:11:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Apr-2026 11:58:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[03-Apr-2026 11:58:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[03-Apr-2026 11:58:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[03-Apr-2026 11:58:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17

@@ -1,0 +1,208 @@
+[20-Jun-2025 01:41:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[23-Jun-2025 23:44:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[24-Jun-2025 00:18:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[04-Jul-2025 13:59:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[06-Sep-2025 14:02:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[06-Sep-2025 14:19:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[12-Sep-2025 12:31:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[12-Sep-2025 12:46:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[14-Sep-2025 10:43:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[14-Sep-2025 10:58:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[22-Sep-2025 19:25:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[22-Sep-2025 19:46:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[03-Oct-2025 14:03:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[03-Oct-2025 14:28:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[15-Oct-2025 16:51:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[15-Oct-2025 17:05:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 09:59:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 19:39:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Nov-2025 23:38:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[28-Nov-2025 17:35:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[28-Nov-2025 17:35:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Dec-2025 20:43:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[02-Dec-2025 20:50:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[07-Dec-2025 09:41:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[07-Dec-2025 11:32:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[10-Dec-2025 17:31:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[10-Dec-2025 17:31:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[12-Dec-2025 20:43:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[12-Dec-2025 20:43:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[13-Dec-2025 11:23:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[13-Dec-2025 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[20-Dec-2025 23:52:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[24-Dec-2025 16:08:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[24-Dec-2025 16:33:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[15-Jan-2026 21:48:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[15-Jan-2026 22:08:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[27-Feb-2026 12:09:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[18-Mar-2026 20:32:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[18-Mar-2026 20:45:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[18-Mar-2026 20:45:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[27-Mar-2026 09:27:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[31-Mar-2026 23:38:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[31-Mar-2026 23:49:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20
+[01-Apr-2026 15:56:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WpOrg\Requests\Utility\CaseInsensitiveDictionary' not found in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/Requests/src/Response/Headers.php on line 20

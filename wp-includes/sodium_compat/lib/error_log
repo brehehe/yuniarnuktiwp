@@ -1,0 +1,472 @@
+[10-May-2025 14:06:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-May-2025 16:42:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[12-May-2025 02:02:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[15-May-2025 09:03:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[17-May-2025 13:11:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[31-May-2025 03:26:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[20-Jun-2025 01:36:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[23-Jun-2025 23:59:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Jul-2025 14:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Aug-2025 04:12:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[22-Aug-2025 07:33:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[25-Aug-2025 00:46:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[29-Aug-2025 00:45:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[29-Aug-2025 00:46:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[29-Aug-2025 19:17:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[30-Aug-2025 06:39:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[30-Aug-2025 06:40:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[01-Sep-2025 13:40:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[01-Sep-2025 13:43:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Sep-2025 13:21:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Sep-2025 03:47:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Sep-2025 07:42:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[06-Sep-2025 14:14:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[06-Sep-2025 14:28:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[06-Sep-2025 22:24:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[09-Sep-2025 09:46:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[09-Sep-2025 09:47:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Sep-2025 07:42:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Sep-2025 07:46:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Sep-2025 23:06:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[11-Sep-2025 08:17:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[12-Sep-2025 12:42:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[12-Sep-2025 12:52:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[14-Sep-2025 10:52:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[14-Sep-2025 11:04:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[20-Sep-2025 04:57:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[20-Sep-2025 13:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[22-Sep-2025 19:39:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[22-Sep-2025 19:56:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Oct-2025 14:20:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Oct-2025 14:41:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[08-Oct-2025 04:26:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[09-Oct-2025 03:37:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[14-Oct-2025 00:01:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[15-Oct-2025 17:00:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[15-Oct-2025 17:14:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[16-Oct-2025 19:34:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 10:08:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Nov-2025 21:37:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Nov-2025 01:22:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[06-Nov-2025 19:27:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[28-Nov-2025 17:35:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[28-Nov-2025 17:35:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[29-Nov-2025 06:17:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[30-Nov-2025 13:49:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Dec-2025 20:48:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Dec-2025 20:54:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Dec-2025 13:42:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[07-Dec-2025 09:40:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[07-Dec-2025 11:32:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Dec-2025 17:31:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[10-Dec-2025 17:31:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[12-Dec-2025 20:42:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[12-Dec-2025 20:43:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[13-Dec-2025 11:23:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[13-Dec-2025 11:23:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[14-Dec-2025 07:13:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[20-Dec-2025 23:53:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[23-Dec-2025 00:44:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[24-Dec-2025 16:24:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[24-Dec-2025 16:44:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[25-Dec-2025 07:47:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[08-Jan-2026 01:54:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[08-Jan-2026 02:02:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[15-Jan-2026 22:01:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[15-Jan-2026 22:19:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[21-Jan-2026 23:17:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[21-Jan-2026 23:20:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[26-Jan-2026 16:55:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[28-Jan-2026 15:14:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[04-Feb-2026 13:27:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[05-Feb-2026 13:32:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[06-Feb-2026 11:29:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[09-Feb-2026 13:38:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[13-Feb-2026 07:32:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[19-Feb-2026 02:09:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[19-Feb-2026 12:19:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[25-Feb-2026 14:49:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[27-Feb-2026 12:09:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[27-Feb-2026 22:21:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[01-Mar-2026 11:31:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[01-Mar-2026 11:40:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Mar-2026 13:27:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[08-Mar-2026 03:49:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[09-Mar-2026 17:49:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[14-Mar-2026 23:56:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[16-Mar-2026 05:29:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[18-Mar-2026 20:32:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[18-Mar-2026 20:32:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[18-Mar-2026 20:45:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[18-Mar-2026 20:45:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[26-Mar-2026 06:55:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[26-Mar-2026 08:50:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[27-Mar-2026 09:27:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[31-Mar-2026 23:46:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[31-Mar-2026 23:54:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[01-Apr-2026 15:55:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[02-Apr-2026 20:49:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Apr-2026 00:44:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Apr-2026 06:18:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6
+[03-Apr-2026 11:53:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Compat' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/lib/ristretto255.php on line 6

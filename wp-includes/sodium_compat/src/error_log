@@ -1,0 +1,264 @@
+[10-May-2025 14:06:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[10-May-2025 16:43:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[12-May-2025 02:02:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[15-May-2025 09:04:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[17-May-2025 13:11:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[31-May-2025 03:26:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[24-Jun-2025 00:01:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[04-Aug-2025 04:12:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[26-Aug-2025 22:44:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[28-Aug-2025 14:45:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[06-Sep-2025 14:16:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[06-Sep-2025 14:30:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[08-Sep-2025 13:13:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[12-Sep-2025 12:44:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[12-Sep-2025 12:54:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[14-Sep-2025 10:55:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[14-Sep-2025 11:06:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[22-Sep-2025 19:42:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[22-Sep-2025 19:59:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[03-Oct-2025 14:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[03-Oct-2025 14:45:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[09-Oct-2025 03:38:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[15-Oct-2025 17:02:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[15-Oct-2025 17:17:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[20-Oct-2025 18:53:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[23-Oct-2025 15:34:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 10:06:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Nov-2025 21:57:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[03-Nov-2025 01:43:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[28-Nov-2025 17:35:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[28-Nov-2025 17:35:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Dec-2025 20:49:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[02-Dec-2025 20:55:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[07-Dec-2025 09:40:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[07-Dec-2025 11:32:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[10-Dec-2025 17:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[10-Dec-2025 17:31:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[12-Dec-2025 20:42:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[12-Dec-2025 20:42:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[13-Dec-2025 11:23:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[13-Dec-2025 11:23:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[20-Dec-2025 23:53:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[21-Dec-2025 15:48:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[24-Dec-2025 16:29:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[24-Dec-2025 16:49:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[15-Jan-2026 22:05:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[15-Jan-2026 22:22:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[27-Feb-2026 12:09:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[14-Mar-2026 23:54:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[18-Mar-2026 20:32:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[18-Mar-2026 20:32:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[18-Mar-2026 20:45:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[18-Mar-2026 20:45:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[26-Mar-2026 06:59:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[26-Mar-2026 08:55:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[27-Mar-2026 09:27:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[31-Mar-2026 23:47:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[31-Mar-2026 23:55:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9
+[01-Apr-2026 15:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/sodium_compat/src/File.php on line 9

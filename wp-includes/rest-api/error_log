@@ -1,0 +1,764 @@
+[24-Apr-2025 13:08:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Apr-2025 13:09:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Apr-2025 13:09:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Apr-2025 13:13:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Apr-2025 13:13:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-May-2025 09:27:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-May-2025 17:53:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-May-2025 17:59:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[07-May-2025 03:28:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[07-May-2025 03:32:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[08-May-2025 16:37:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[08-May-2025 16:38:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-May-2025 14:04:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-May-2025 16:39:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[11-May-2025 05:13:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-May-2025 01:59:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-May-2025 22:34:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[15-May-2025 08:54:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[17-May-2025 13:08:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-May-2025 04:44:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-May-2025 08:06:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[22-May-2025 07:28:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[30-May-2025 16:13:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-May-2025 03:22:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-May-2025 05:00:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-May-2025 12:36:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Jun-2025 03:40:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Jun-2025 18:55:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[05-Jun-2025 09:18:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[19-Jun-2025 05:03:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Jun-2025 23:57:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Jun-2025 00:19:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Jun-2025 15:54:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[25-Jun-2025 20:17:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[28-Jun-2025 05:35:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Jul-2025 14:30:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[06-Jul-2025 14:46:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Jul-2025 06:31:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Jul-2025 18:26:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[15-Jul-2025 19:49:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[16-Jul-2025 21:18:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[17-Jul-2025 17:43:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[17-Jul-2025 18:34:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[17-Jul-2025 22:41:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Jul-2025 20:14:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Jul-2025 12:45:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[29-Jul-2025 17:01:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Aug-2025 07:27:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Aug-2025 04:08:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[22-Aug-2025 07:37:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[25-Aug-2025 00:50:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Aug-2025 06:22:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Aug-2025 06:24:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Aug-2025 22:41:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[28-Aug-2025 14:42:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[29-Aug-2025 00:48:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[29-Aug-2025 00:49:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[29-Aug-2025 19:19:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[30-Aug-2025 06:41:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[30-Aug-2025 06:42:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-Aug-2025 20:03:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Sep-2025 13:44:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Sep-2025 13:47:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Sep-2025 13:24:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Sep-2025 03:51:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Sep-2025 07:45:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[06-Sep-2025 14:12:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[08-Sep-2025 13:14:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[09-Sep-2025 09:48:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[09-Sep-2025 09:49:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-Sep-2025 07:47:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-Sep-2025 23:09:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[11-Sep-2025 08:20:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Sep-2025 12:41:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Sep-2025 10:51:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Sep-2025 04:59:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[22-Sep-2025 19:36:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[30-Sep-2025 19:01:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Oct-2025 14:16:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[07-Oct-2025 09:53:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[08-Oct-2025 04:29:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[09-Oct-2025 03:28:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Oct-2025 00:05:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[15-Oct-2025 16:58:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[16-Oct-2025 19:38:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Oct-2025 18:50:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Oct-2025 15:33:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 10:09:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Nov-2025 21:21:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Nov-2025 01:08:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Nov-2025 03:49:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[28-Nov-2025 17:35:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[28-Nov-2025 17:35:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[29-Nov-2025 06:20:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Dec-2025 20:47:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[07-Dec-2025 09:40:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[07-Dec-2025 11:32:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-Dec-2025 17:31:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[10-Dec-2025 17:31:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Dec-2025 20:43:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Dec-2025 20:43:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[13-Dec-2025 11:23:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[13-Dec-2025 11:24:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:28:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:29:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:30:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:31:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:33:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:34:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:36:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:37:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:38:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:40:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:41:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:42:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:43:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:44:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:46:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:47:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:48:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:48:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:49:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:49:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:50:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:50:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:50:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:52:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:53:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:54:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:55:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:57:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:58:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Dec-2025 23:59:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[21-Dec-2025 00:00:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[21-Dec-2025 00:01:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Dec-2025 16:21:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[15-Jan-2026 21:59:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[21-Jan-2026 23:26:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[28-Jan-2026 15:17:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Feb-2026 13:33:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[06-Feb-2026 11:35:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[09-Feb-2026 13:42:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Feb-2026 22:17:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[13-Feb-2026 07:42:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Feb-2026 23:31:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[19-Feb-2026 12:24:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[19-Feb-2026 14:11:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Feb-2026 03:36:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Feb-2026 21:43:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[24-Feb-2026 20:58:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[27-Feb-2026 12:07:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[27-Feb-2026 22:23:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Mar-2026 11:35:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Mar-2026 11:44:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Mar-2026 13:31:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[14-Mar-2026 23:48:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[15-Mar-2026 04:58:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[18-Mar-2026 02:00:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[18-Mar-2026 20:32:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[18-Mar-2026 20:32:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[18-Mar-2026 20:44:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[18-Mar-2026 20:44:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[19-Mar-2026 11:42:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[20-Mar-2026 10:11:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[21-Mar-2026 12:12:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[22-Mar-2026 10:54:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[23-Mar-2026 16:27:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Mar-2026 05:11:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Mar-2026 06:56:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[26-Mar-2026 08:52:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[27-Mar-2026 03:03:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[27-Mar-2026 09:26:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[30-Mar-2026 22:52:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-Mar-2026 22:40:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[31-Mar-2026 23:45:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[01-Apr-2026 15:55:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Apr-2026 04:21:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[02-Apr-2026 21:01:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Apr-2026 00:53:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Apr-2026 06:11:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Apr-2026 11:58:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[03-Apr-2026 12:16:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[04-Apr-2026 14:29:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
+[12-Apr-2026 06:06:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'WP_HTTP_Response' not found in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/wwwa4998/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17
